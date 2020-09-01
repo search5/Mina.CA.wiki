@@ -2,7 +2,13 @@ Welcome to the Mina.CA wiki!
 * https://jamielinux.com/docs/openssl-certificate-authority/create-the-intermediate-pair.html
 * https://knowledge.digicert.com/solution/SO11972.html
 * https://support.citrix.com/article/CTX135602
-
+* https://gist.github.com/jchandra74/36d5f8d0e11960dd8f80260801109ab0
+* https://www.youtube.com/watch?v=qoS4bLmstlk
+* https://medium.com/@groksrc/create-an-openssl-self-signed-san-cert-in-a-single-command-627fd771f25
+* https://daemon-notes.com/articles/other/certificates
+* https://www.lesstif.com/syshttps://serverfault.com/questions/845766/generating-a-self-signed-cert-with-openssl-that-works-in-chrome-58
+tem-admin/openssl-root-ca-ssl-6979614.html
+* https://fabianlee.org/2018/02/17/ubuntu-creating-a-self-signed-san-certificate-using-openssl/
 
 ```
 How to decode a Certificate Signing Request (CSR) file using OpenSSL
